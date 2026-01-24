@@ -1,0 +1,22 @@
+import numpy as np
+a=np.arange(12)
+#reshape
+print(a,"\n")
+b=a.reshape(3,4)
+print(b,"\n")
+#flatten
+c=b.flatten()
+print('c',c)
+c[0]=200
+print(b,'b\n')
+print(c,"\n")
+#ravel
+ravel=b.ravel()
+ravel[0]=100
+print(ravel,"\n")
+ravel=ravel.reshape(3,4)
+print(ravel,"\n")
+print("orif\n",b)
+#transpose
+print(ravel.T,"\n")
+print

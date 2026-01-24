@@ -1,0 +1,41 @@
+fusion retrival
+
+suppose if we have multiple retrivers that
+**keyword retrival**
+**vector retrival**
+**multiple vector retrival**
+each of the document may find relevant doc but we dont know which one to consider
+so we use fusion retrival which combines result from multiple retrivals into one final ranked list
+how it works:
+
+run multiple retrival pipelines i.e run the query through each retrival separately
+each gives ranked list of documents
+Normalize scores from different retrivers because for keyword search we use BM25 which is baed on keys suppose if a key repeates more times than other than the doc will have higher ranking and vector emmedings the numbers which are close to query those will have highest priority
+ and then we get collection of top documents from each technique and we send all those to the LLM to get the answer 4
+ but we have combined list of doc's
+ but some are most relevant docs
+ some are partially relevant 
+ some are less relevant
+ so to send the most relevant doc's to the LLM we use reRanking
+
+**Re-Ranking the fusioned doc's**
+there are two main ways its done
+one is **Embedding_Based Scoring**
+here we compute the similarity between the query vector and each document again
+and we sort the doc's based on the similarity
+second one is **LLM/Cross-Encoder Based Re-Ranking**
+ Here we use a small LLM or a cross encoder model
+ give query+document to the LLM and ask how relevant this are? 
+ this method is more accurate because it understands the context deeply
+
+
+ **Actual practise i need to do**
+ instead rewards  trigger dopomine quicky , your brain says do this ,you feel good
+ **but hardwork towards your dream is delayed dream-> brain says no boring
+ Determination is (**not about never watching netflix**) and  **its about creating a system** 
+ so that bloody distraction doest win over determination
+
+ **Train your Brain**
+ 
+
+

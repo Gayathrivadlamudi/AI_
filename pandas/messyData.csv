@@ -1,0 +1,10 @@
+Name,Department,Salary,JoinDate,Gender
+ Alice ,IT,"50,000",2023-05-10,F
+Bob,HR,60000,2021-12-30,F
+Carol,IT,,2022-03-25,M
+,Finance,70000,2020-08-15,M
+Eve,,65000,2022-11-01,M
+John,HR,55000,2021-07-20,F
+Mike,IT,48000,2023-01-15,M
+Sara,Finance,,"2022-09-10",F
+Tom,HR,62000,2023-02-28,M

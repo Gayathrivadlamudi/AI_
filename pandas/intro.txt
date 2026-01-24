@@ -1,0 +1,19 @@
+the difference between numpys and pandas is numpys deals with caluclations on large and matrices
+and pandas deals with data like analysis ,cleaning of CSV files
+if there are csv file or excel files it may be difficult to handle the data
+pandas organize the data into rows and columns
+we use it for
+loading the csv files
+cleaning ,filtering,reshaping the data
+Handling missing data
+Grouping ,aggregating,summarizing
+
+To install pandas we need to use pip install pandas
+
+
+ivala em cheyali 
+1)ai news ✅
+2)pandas completion 
+3)flutter revsion completion
+4)java revsion 
+5)intiki velaka rag model build cheyali ,quiz,weather,DSA full reviosn,flutter expert kuda

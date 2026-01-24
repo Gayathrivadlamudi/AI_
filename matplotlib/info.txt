@@ -1,0 +1,9 @@
+matplotlib is a python library mainly used for visulizations like line charts,bar charts,scatterplot,histograms
+so that we can identify patterns and trends and companies
+even seaborn and pands's .plot() uses matplot behind
+As raw numbers are hard to understand but by visulizing we can understand them easily
+we need to install matplotlib
+pip install matplotlib
+then in code we can import it by
+import matplotlib.pyplot as plt
+pyplot is a model inside matplotlib which contains all the functions so we can plot the data

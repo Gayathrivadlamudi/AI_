@@ -1,0 +1,11 @@
+Name,Age,Department,Salary
+Alice,28.0,,50000.0
+Bob,35.0,IT,70000.0
+Carol,32.0,Finance,
+David,29.0,,45000.0
+Eve,40.0,,90000.0
+Frank,38.0,HR,80000.0
+Grace,31.0,Finance,75000.0
+Henry,,IT,65000.0
+Ivy,27.0,HR,
+Jack,36.0,Finance,72000.0
